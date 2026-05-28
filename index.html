@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JK Tours & Travels - Your World, Our Journey</title>
+  <meta name="description"
+    content="Discover unforgettable journeys to the world's most amazing places with JK Tours & Travels. Best price guarantee, 85+ countries, 1500+ tours completed.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Poppins:wght@300;400;500;600;700;800&family=Dancing+Script:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ═══════════ HEADER ═══════════ -->
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#" class="logo-link" id="logo">
+        <img src="logo.png" alt="JK Tours & Travels" class="logo-img">
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li class="nav-item active"><a href="#home">Home</a></li>
+          <li class="nav-item"><a href="#destinations">Destinations</a></li>
+          <li class="nav-item"><a href="#services">Services</a></li>
+          <li class="nav-item"><a href="#about">About Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <div class="nav-phone">
+          <div class="phone-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+            </svg>
+          </div>
+          <div class="phone-text">
+            <span class="phone-number">+91 98765 43210</span>
+            <span class="phone-label">24/7 Support</span>
+          </div>
+        </div>
+        <button class="book-now-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+          Book Now
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+            <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5" fill="none" />
+          </svg>
+        </button>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════════ HERO SECTION ═══════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <video autoplay loop muted playsinline preload="none" id="hero-bg-video">
+        <source data-src="herobg.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+
+
+
+    <div class="hero-float pin-float" data-speed="0.03" style="top: 72%; right: 18%;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="38" height="38">
+        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#2196f3"
+          stroke="white" />
+        <circle cx="12" cy="9" r="3" fill="white" />
+      </svg>
+    </div>
+
+    <div class="hero-container">
+      <!-- Left Hero Column: Headings & Copy -->
+      <div class="hero-content">
+        <div class="explore-pill">
+          <span class="explore-pill-text">EXPLORE. DREAM. DISCOVER.</span>
+          <span class="explore-pill-plane">✈</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="hero-your-world">Your World,</span>
+          <span class="hero-our-journey">Our Journey.</span>
+        </h1>
+
+        <p class="hero-desc">
+          Discover breathtaking destinations, handpicked experiences and unforgettable journeys with <span
+            class="highlight-gold">JK Tours & Travels</span>.
+        </p>
+
+        <div class="hero-actions">
+          <button class="cta-btn primary"
+            onclick="document.getElementById('destinations').scrollIntoView({behavior:'smooth'})">
+            EXPLORE DESTINATIONS
+            <svg class="cta-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="16"
+              height="16">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+          <button class="cta-btn outline"
+            onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+            BOOK NOW
+            <svg class="cta-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="16"
+              height="16">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Hero Column: Vertical Glassmorphic Floating Cards -->
+      <div class="hero-badges">
+        <!-- Badge 1: Best Price Guaranteed -->
+        <div class="hero-badge" data-tilt data-tilt-max="8">
+          <div class="badge-icon-wrap gold">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" />
+            </svg>
+          </div>
+          <div class="badge-text-wrap">
+            <span class="badge-title">Best Price</span>
+            <span class="badge-sub">Guaranteed</span>
+          </div>
+        </div>
+
+        <!-- Badge 2: Secure Booking -->
+        <div class="hero-badge" data-tilt data-tilt-max="8">
+          <div class="badge-icon-wrap blue">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
+            </svg>
+          </div>
+          <div class="badge-text-wrap">
+            <span class="badge-title">Secure</span>
+            <span class="badge-sub">Booking</span>
+          </div>
+        </div>
+
+        <!-- Badge 3: 24/7 Support -->
+        <div class="hero-badge" data-tilt data-tilt-max="8">
+          <div class="badge-icon-wrap purple">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2c-4.97 0-9 4.03-9 9v7c0 1.66 1.34 3 3 3h3v-8H5v-2c0-3.87 3.13-7 7-7s7 3.13 7 7v2h-4v8h3c1.66 0 3-1.34 3-3v-7c0-4.97-4.03-9-9-9z" />
+            </svg>
+          </div>
+          <div class="badge-text-wrap">
+            <span class="badge-title">24/7</span>
+            <span class="badge-sub">Support</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Booking Capsule and Stats Bar: Parallel Layout -->
+    <div class="hero-bottom">
+      <div class="hero-search-bar" data-tilt data-tilt-max="2">
+        <div class="search-field" id="destinationField">
+          <div class="search-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+            </svg>
+          </div>
+          <div class="search-text-content">
+            <span class="search-label">DESTINATION</span>
+            <span class="search-placeholder" id="destPlaceholder">Where to?</span>
+            <select class="hidden-select" id="destSelect"
+              style="position: absolute; opacity: 0; width: 0; height: 0; pointer-events: none; border: none;">
+              <option value="" disabled selected>Where to?</option>
+              <option value="Maldives">Maldives</option>
+              <option value="Switzerland">Switzerland</option>
+              <option value="Bali">Bali</option>
+              <option value="Dubai">Dubai</option>
+              <option value="Paris">Paris</option>
+            </select>
+          </div>
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field" id="checkinField">
+          <div class="search-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+            </svg>
+          </div>
+          <div class="search-text-content">
+            <span class="search-label">CHECK-IN</span>
+            <span class="search-placeholder" id="checkinPlaceholder">Select date</span>
+            <input type="date" class="hidden-date-picker" id="checkinInput"
+              style="position: absolute; opacity: 0; width: 0; height: 0; pointer-events: none; border: none;" />
+          </div>
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field" id="checkoutField">
+          <div class="search-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+            </svg>
+          </div>
+          <div class="search-text-content">
+            <span class="search-label">CHECK-OUT</span>
+            <span class="search-placeholder" id="checkoutPlaceholder">Select date</span>
+            <input type="date" class="hidden-date-picker" id="checkoutInput"
+              style="position: absolute; opacity: 0; width: 0; height: 0; pointer-events: none; border: none;" />
+          </div>
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field" id="travelersField">
+          <div class="search-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
+            </svg>
+          </div>
+          <div class="search-text-content">
+            <span class="search-label">TRAVELERS</span>
+            <span class="search-placeholder" id="travelersPlaceholder">2 Travelers, 1 Room</span>
+            <select class="hidden-select" id="travelersSelect"
+              style="position: absolute; opacity: 0; width: 0; height: 0; pointer-events: none; border: none;">
+              <option value="1 Traveler, 1 Room">1 Traveler, 1 Room</option>
+              <option value="2 Travelers, 1 Room" selected>2 Travelers, 1 Room</option>
+              <option value="2 Travelers, 2 Rooms">2 Travelers, 2 Rooms</option>
+              <option value="4 Travelers, 2 Rooms">4 Travelers, 2 Rooms</option>
+              <option value="Family Suite (5+)">Family Suite (5+)</option>
+            </select>
+          </div>
+        </div>
+        <button class="search-btn" aria-label="Search"
+          onclick="alert('Searching for available tours to ' + (document.getElementById('destSelect').value || 'your destination') + '!');">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+          </svg>
+        </button>
+      </div>
+      <div class="stats-bar" style="display: none;">
+        <div class="stats-container">
+          <div class="stat-item glass-card" data-tilt data-tilt-max="5">
+            <div class="stat-icon-wrap gold">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+              </svg>
+            </div>
+            <div class="stat-content">
+              <div class="stat-number-wrap">
+                <span class="stat-number" data-target="12000">0</span><span class="stat-suffix">+</span>
+              </div>
+              <span class="stat-label">Happy Travelers</span>
+            </div>
+          </div>
+          <div class="stat-item glass-card" data-tilt data-tilt-max="5">
+            <div class="stat-icon-wrap blue">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+              </svg>
+            </div>
+            <div class="stat-content">
+              <div class="stat-number-wrap">
+                <span class="stat-number" data-target="85">0</span><span class="stat-suffix">+</span>
+              </div>
+              <span class="stat-label">Countries</span>
+            </div>
+          </div>
+          <div class="stat-item glass-card" data-tilt data-tilt-max="5">
+            <div class="stat-icon-wrap orange">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zM9 14H7v-2h2v2zm4 0h-2v-2h2v2zm4 0h-2v-2h2v2z" />
+              </svg>
+            </div>
+            <div class="stat-content">
+              <div class="stat-number-wrap">
+                <span class="stat-number" data-target="1500">0</span><span class="stat-suffix">+</span>
+              </div>
+              <span class="stat-label">Tours Completed</span>
+            </div>
+          </div>
+          <div class="stat-item glass-card" data-tilt data-tilt-max="5">
+            <div class="stat-icon-wrap green">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+              </svg>
+            </div>
+            <div class="stat-content">
+              <div class="stat-number-wrap">
+                <span class="stat-number-custom">4.8/5</span>
+              </div>
+              <span class="stat-label">Customer Rating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ POPULAR DESTINATIONS ═══════════ -->
+  <section class="destinations" id="destinations">
+    <div class="container">
+      <div class="dest-section-header">
+        <div class="dest-header-content">
+          <span class="dest-pre-title">EXPLORE THE WORLD ✈</span>
+          <h2 class="section-title dest-main-title">
+            Popular Destinations
+            <svg class="title-underline" viewBox="0 0 200 20" preserveAspectRatio="none">
+              <path d="M0,10 Q100,20 200,5" fill="none" stroke="var(--gold)" stroke-width="4" stroke-linecap="round" />
+            </svg>
+          </h2>
+          <p class="dest-desc">Handpicked places around the world for unforgettable experiences.</p>
+        </div>
+        <div class="carousel-nav">
+          <button class="carousel-btn prev" id="destPrev" aria-label="Previous">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+            </svg>
+          </button>
+          <button class="carousel-btn next" id="destNext" aria-label="Next">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="destinations-carousel">
+        <div class="destinations-track" id="destTrack">
+          <!-- Maldives -->
+          <div class="dest-card new-dest-card" data-tilt data-tilt-max="5" data-tilt-glare data-tilt-max-glare="0.1">
+            <div class="dest-image-wrapper">
+              <img src="maldives_dest.png" alt="Maldives" loading="lazy">
+              <div class="dest-badge-left" style="background: #2563eb;">
+                <span>🏆</span> Best Seller
+              </div>
+              <div class="dest-badge-right">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                    fill="#facc15" />
+                </svg> 4.9
+              </div>
+            </div>
+            <div class="dest-content-dark">
+              <div class="dest-title-row">
+                <div class="dest-title-left">
+                  <h3>Maldives</h3>
+                  <p class="dest-sub">Paradise on Earth</p>
+                  <p class="dest-price-new">From <span>$699</span></p>
+                </div>
+                <button class="dest-arrow-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+              <div class="dest-divider"></div>
+              <div class="dest-meta-row">
+                <div class="meta-item">☀️ 28°C</div>
+                <div class="meta-item">🕒 5 Days</div>
+                <div class="meta-item">👥 2-4</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Switzerland -->
+          <div class="dest-card new-dest-card" data-tilt data-tilt-max="5" data-tilt-glare data-tilt-max-glare="0.1">
+            <div class="dest-image-wrapper">
+              <img src="switzerland_dest.png" alt="Switzerland" loading="lazy">
+              <div class="dest-badge-left" style="background: #dc2626;">
+                <span>🔥</span> Popular
+              </div>
+              <div class="dest-badge-right">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                    fill="#facc15" />
+                </svg> 4.8
+              </div>
+            </div>
+            <div class="dest-content-dark">
+              <div class="dest-title-row">
+                <div class="dest-title-left">
+                  <h3>Switzerland</h3>
+                  <p class="dest-sub">The Land of Alps</p>
+                  <p class="dest-price-new">From <span>$899</span></p>
+                </div>
+                <button class="dest-arrow-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+              <div class="dest-divider"></div>
+              <div class="dest-meta-row">
+                <div class="meta-item">☁️ 18°C</div>
+                <div class="meta-item">🕒 7 Days</div>
+                <div class="meta-item">👥 2-6</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bali -->
+          <div class="dest-card new-dest-card" data-tilt data-tilt-max="5" data-tilt-glare data-tilt-max-glare="0.1">
+            <div class="dest-image-wrapper">
+              <img src="bali_dest.png" alt="Bali" loading="lazy">
+              <div class="dest-badge-left" style="background: #9333ea;">
+                <span>📈</span> Trending
+              </div>
+              <div class="dest-badge-right">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                    fill="#facc15" />
+                </svg> 4.8
+              </div>
+            </div>
+            <div class="dest-content-dark">
+              <div class="dest-title-row">
+                <div class="dest-title-left">
+                  <h3>Bali</h3>
+                  <p class="dest-sub">Island of Gods</p>
+                  <p class="dest-price-new">From <span>$599</span></p>
+                </div>
+                <button class="dest-arrow-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+              <div class="dest-divider"></div>
+              <div class="dest-meta-row">
+                <div class="meta-item">☀️ 27°C</div>
+                <div class="meta-item">🕒 6 Days</div>
+                <div class="meta-item">👥 2-5</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dubai -->
+          <div class="dest-card new-dest-card" data-tilt data-tilt-max="5" data-tilt-glare data-tilt-max-glare="0.1">
+            <div class="dest-image-wrapper">
+              <img src="dubai_dest.png" alt="Dubai" loading="lazy">
+              <div class="dest-badge-left" style="background: #0ea5e9;">
+                <span>⚡</span> Hot Deal
+              </div>
+              <div class="dest-badge-right">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                    fill="#facc15" />
+                </svg> 4.7
+              </div>
+            </div>
+            <div class="dest-content-dark">
+              <div class="dest-title-row">
+                <div class="dest-title-left">
+                  <h3>Dubai</h3>
+                  <p class="dest-sub">City of Dreams</p>
+                  <p class="dest-price-new">From <span>$499</span></p>
+                </div>
+                <button class="dest-arrow-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+              <div class="dest-divider"></div>
+              <div class="dest-meta-row">
+                <div class="meta-item">☀️ 34°C</div>
+                <div class="meta-item">🕒 4 Days</div>
+                <div class="meta-item">👥 2-4</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Paris -->
+          <div class="dest-card new-dest-card" data-tilt data-tilt-max="5" data-tilt-glare data-tilt-max-glare="0.1">
+            <div class="dest-image-wrapper">
+              <img src="paris_dest.png" alt="Paris" loading="lazy">
+              <div class="dest-badge-left" style="background: #e11d48;">
+                <span>🤍</span> Romantic
+              </div>
+              <div class="dest-badge-right">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                    fill="#facc15" />
+                </svg> 4.9
+              </div>
+            </div>
+            <div class="dest-content-dark">
+              <div class="dest-title-row">
+                <div class="dest-title-left">
+                  <h3>Paris</h3>
+                  <p class="dest-sub">City of Love</p>
+                  <p class="dest-price-new">From <span>$699</span></p>
+                </div>
+                <button class="dest-arrow-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+              <div class="dest-divider"></div>
+              <div class="dest-meta-row">
+                <div class="meta-item">☁️ 19°C</div>
+                <div class="meta-item">🕒 5 Days</div>
+                <div class="meta-item">👥 2-4</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="view-all-dest-wrap">
+        <a href="#destinations" class="view-all-dest-btn">View All Destinations →</a>
+      </div>
+
+      <!-- Banner Stats -->
+      <div class="dest-banner">
+        <div class="dest-banner-left">
+          <h2 class="dest-banner-title">
+            Your Journey,
+            <span class="dest-banner-passion">Our Passion</span>
+          </h2>
+          <p class="dest-banner-desc">We craft unforgettable travel experiences with comfort, trust & memories.</p>
+          <button class="dest-banner-btn">Plan Your Trip →</button>
+        </div>
+        <div class="dest-banner-stats">
+          <div class="banner-stat-card">
+            <div class="banner-stat-icon blue">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
+              </svg>
+            </div>
+            <div class="banner-stat-num">12K+</div>
+            <div class="banner-stat-label">Happy Travelers</div>
+            <div class="banner-stat-sub">Trusted by thousands of travelers</div>
+          </div>
+          <div class="banner-stat-card">
+            <div class="banner-stat-icon green">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+              </svg>
+            </div>
+            <div class="banner-stat-num">85+</div>
+            <div class="banner-stat-label">Countries</div>
+            <div class="banner-stat-sub">Exploring the beauty of the world</div>
+          </div>
+          <div class="banner-stat-card">
+            <div class="banner-stat-icon purple">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z" />
+              </svg>
+            </div>
+            <div class="banner-stat-num">1.5K+</div>
+            <div class="banner-stat-label">Tours Completed</div>
+            <div class="banner-stat-sub">Successful journeys and counting</div>
+          </div>
+          <div class="banner-stat-card">
+            <div class="banner-stat-icon orange">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+              </svg>
+            </div>
+            <div class="banner-stat-num">4.8/5</div>
+            <div class="banner-stat-label">Customer Rating</div>
+            <div class="banner-stat-sub">Loved by travelers worldwide</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ TOP TOUR PACKAGES ═══════════ -->
+  <section class="packages" id="packages">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">
+          <strong>Top Tour Packages</strong>
+          <svg class="title-plane" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+          </svg>
+        </h2>
+        <a href="#packages" class="view-all-btn">View All Packages</a>
+      </div>
+
+      <div class="packages-grid">
+        <!-- Package 1: Maldives -->
+        <div class="package-card" data-tilt data-tilt-max="6">
+          <div class="package-badge">Most Popular</div>
+          <div class="package-image">
+            <img src="pkg_maldives.png" alt="Maldives Luxury Escape" loading="lazy">
+          </div>
+          <div class="package-content">
+            <h3 class="package-title">Maldives Luxury Escape</h3>
+            <div class="package-meta">
+              <span>📅 5 Days / 4 Nights</span>
+              <span>👥</span>
+              <span>🚗</span>
+            </div>
+            <div class="package-footer">
+              <div class="package-price"><span class="price-amount">$799</span> /person</div>
+              <button class="package-book-btn">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 2: European Explorer -->
+        <div class="package-card" data-tilt data-tilt-max="6">
+          <div class="package-image">
+            <img src="pkg_europe.png" alt="European Explorer" loading="lazy">
+          </div>
+          <div class="package-content">
+            <h3 class="package-title">European Explorer</h3>
+            <div class="package-meta">
+              <span>📅 7 Days / 6 Nights</span>
+              <span>👥</span>
+              <span>🚗</span>
+            </div>
+            <div class="package-footer">
+              <div class="package-price"><span class="price-amount">$1299</span> /person</div>
+              <button class="package-book-btn">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 3: Bali Honeymoon -->
+        <div class="package-card" data-tilt data-tilt-max="6">
+          <div class="package-image">
+            <img src="pkg_bali.png" alt="Bali Honeymoon Special" loading="lazy">
+          </div>
+          <div class="package-content">
+            <h3 class="package-title">Bali Honeymoon Special</h3>
+            <div class="package-meta">
+              <span>📅 6 Days / 5 Nights</span>
+              <span>👥</span>
+              <span>🚗</span>
+            </div>
+            <div class="package-footer">
+              <div class="package-price"><span class="price-amount">$899</span> /person</div>
+              <button class="package-book-btn">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 4: Dubai -->
+        <div class="package-card" data-tilt data-tilt-max="6">
+          <div class="package-image">
+            <img src="pkg_dubai.png" alt="Dubai Extravaganza" loading="lazy">
+          </div>
+          <div class="package-content">
+            <h3 class="package-title">Dubai Extravaganza</h3>
+            <div class="package-meta">
+              <span>📅 4 Days / 3 Nights</span>
+              <span>👥</span>
+              <span>🚗</span>
+            </div>
+            <div class="package-footer">
+              <div class="package-price"><span class="price-amount">$599</span> /person</div>
+              <button class="package-book-btn">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ OUR SERVICES ═══════════ -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-title center"><strong>Our Services</strong></h2>
+      <div class="services-grid">
+        <div class="service-item" data-tilt data-tilt-max="15">
+          <div class="service-icon-wrap flight">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+            </svg>
+          </div>
+          <span>Flight Booking</span>
+        </div>
+        <div class="service-item" data-tilt data-tilt-max="15">
+          <div class="service-icon-wrap hotel">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z" />
+            </svg>
+          </div>
+          <span>Hotel Reservation</span>
+        </div>
+        <div class="service-item" data-tilt data-tilt-max="15">
+          <div class="service-icon-wrap honeymoon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+            </svg>
+          </div>
+          <span>Honeymoon<br>Packages</span>
+        </div>
+        <div class="service-item" data-tilt data-tilt-max="15">
+          <div class="service-icon-wrap adventure">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M14 6l-3.75 5 2.85 3.8-1.6 1.2C9.81 13.75 7 10 7 10l-6 8h22L14 6z" />
+            </svg>
+          </div>
+          <span>Adventure Tours</span>
+        </div>
+        <div class="service-item" data-tilt data-tilt-max="15">
+          <div class="service-icon-wrap cruise">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M20 21c-1.39 0-2.78-.47-4-1.32-2.44 1.71-5.56 1.71-8 0C6.78 20.53 5.39 21 4 21H2v2h2c1.38 0 2.74-.35 4-.99 2.52 1.29 5.48 1.29 8 0 1.26.65 2.62.99 4 .99h2v-2h-2zM3.95 19H4c1.6 0 3.02-.88 4-2 .98 1.12 2.4 2 4 2s3.02-.88 4-2c.98 1.12 2.4 2 4 2h.05l1.89-6.68c.08-.26.06-.54-.06-.78s-.34-.42-.6-.5L20 10.62V6c0-1.1-.9-2-2-2h-3V1H9v3H6c-1.1 0-2 .9-2 2v4.62l-1.29.42c-.26.08-.48.26-.6.5s-.15.52-.06.78L3.95 19zM6 6h12v3.97L12 8 6 9.97V6z" />
+            </svg>
+          </div>
+          <span>Cruise Trips</span>
+        </div>
+        <div class="service-item" data-tilt data-tilt-max="15">
+          <div class="service-icon-wrap visa">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V6h16v12zM6 10h2v2H6v-2zm0 4h8v2H6v-2zm10-4h2v2h-2v-2zm-4 0h2v2h-2v-2z" />
+            </svg>
+          </div>
+          <span>Visa Assistance</span>
+        </div>
+        <div class="service-item" data-tilt data-tilt-max="15">
+          <div class="service-icon-wrap cab">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z" />
+            </svg>
+          </div>
+          <span>Cab Services</span>
+        </div>
+        <div class="service-item" data-tilt data-tilt-max="15">
+          <div class="service-icon-wrap support">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 1c-4.97 0-9 4.03-9 9v7c0 1.66 1.34 3 3 3h3v-8H5v-2c0-3.87 3.13-7 7-7s7 3.13 7 7v2h-4v8h3c1.66 0 3-1.34 3-3v-7c0-4.97-4.03-9-9-9z" />
+            </svg>
+          </div>
+          <span>24/7 Support</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ WHY CHOOSE US + TESTIMONIALS + NEWSLETTER ═══════════ -->
+  <section class="info-strip" id="about">
+    <div class="container info-grid">
+      <!-- Why Choose Us -->
+      <div class="why-choose">
+        <h3 class="info-title">Why Choose JK Tours & Travels?</h3>
+        <ul class="why-list">
+          <li><span class="bullet green"></span> Best Price Guarantee</li>
+          <li><span class="bullet green"></span> Handpicked Destinations</li>
+          <li><span class="bullet green"></span> Secure & Easy Booking</li>
+          <li><span class="bullet green"></span> 24/7 Customer Support</li>
+          <li><span class="bullet green"></span> Unforgettable Experiences</li>
+        </ul>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="testimonials-mini" id="testimonials">
+        <div class="testi-header">
+          <h3 class="info-title">What Our Travelers Say</h3>
+          <a href="#" class="view-all-btn small">View All Reviews</a>
+        </div>
+        <div class="testi-cards">
+          <div class="testi-card">
+            <div class="testi-quote">❝</div>
+            <p>"Our trip with JK Tours & Travels was absolutely amazing! Everything was perfectly planned. Highly
+              recommended!"</p>
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-author">
+              <div class="testi-avatar">PS</div>
+              <div>
+                <strong>Priya Sharma</strong>
+                <span>Chennai, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-quote">❝</div>
+            <p>"Best travel experience ever! Excellent service and support throughout the trip."</p>
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-author">
+              <div class="testi-avatar">RK</div>
+              <div>
+                <strong>Ramesh Kumar</strong>
+                <span>Bangalore, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="newsletter" id="contact">
+        <h3 class="info-title">Subscribe to Our Newsletter</h3>
+        <p class="newsletter-desc">Get exclusive offers,<br>travel tips & more updates!</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit" class="subscribe-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand -->
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="logo-emblem small">
+              <span class="logo-letters">JK</span>
+              <span class="logo-sub-text">TOURS &<br>TRAVELS</span>
+            </div>
+          </div>
+          <p class="footer-tagline">Your World, Our Journey.<br>Discover. Explore. Experience.</p>
+          <div class="footer-social">
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+            <a href="https://wa.me/919876543210" class="social-icon" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <div class="footer-links-double">
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#destinations">Destinations</a></li>
+              <li><a href="#packages">Packages</a></li>
+            </ul>
+            <ul>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#testimonials">Blog</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Col 3: Top Destinations -->
+        <div class="footer-links-col">
+          <h4>Top Destinations</h4>
+          <div class="footer-links-double">
+            <ul>
+              <li><a href="#">Maldives</a></li>
+              <li><a href="#">Switzerland</a></li>
+              <li><a href="#">Bali</a></li>
+              <li><a href="#">Dubai</a></li>
+              <li><a href="#">Paris</a></li>
+            </ul>
+            <ul>
+              <li><a href="#">Thailand</a></li>
+              <li><a href="#">Singapore</a></li>
+              <li><a href="#">Australia</a></li>
+              <li><a href="#">New Zealand</a></li>
+              <li><a href="#">Europe</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Col 4: Contact Info -->
+        <div class="footer-contact">
+          <h4>Contact Info</h4>
+          <div class="contact-items">
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+              </svg>
+              <span>+91 98765 43210</span>
+            </div>
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+              </svg>
+              <span>info@jktours.com</span>
+            </div>
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+              </svg>
+              <span>123, Travel Street,<br>Chennai, India - 600001</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="copyright-bar">
+        <p>© 2024 JK Tours & Travels. All Rights Reserved.</p>
+        <div class="copyright-links">
+          <a href="#">Privacy Policy</a>
+          <span>|</span>
+          <a href="#">Terms & Conditions</a>
+        </div>
+        <p class="made-with">Made with ❤️ for travelers</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp">
+    <span class="whatsapp-tooltip">Chat with us</span>
+    <svg viewBox="0 0 24 24" fill="currentColor" class="whatsapp-icon">
+      <path
+        d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.504-5.727-1.464L0 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm5.56-1.389c-.295-.149-1.748-.863-2.019-.962-.27-.099-.467-.149-.663.149-.197.297-.767.962-.94 1.159-.173.199-.347.224-.643.075-.296-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.296-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
